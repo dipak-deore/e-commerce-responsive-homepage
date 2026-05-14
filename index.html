@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/utils.css">
+    <title>MyCart</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+    <div class="logo">
+        <img src="img/logo.png" alt="">
+    </div>
+
+    <div class="menu-icon" id="menuIcon">
+        ☰
+    </div>
+
+    <ul id="navLinks">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <div class="search">
+        <input type="text" placeholder="Search Here">
+    </div>
+
+    <button class="btn">Search</button>
+</nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="ad">
+                <div class="card">
+                    <img src="img/card-img/image1.png" alt="">
+                </div>
+                <div class="card">
+                    <img src="img/card-img/image2.png" alt="">
+                </div>
+                <div class="card">
+                    <img src="img/card-img/image3.png" alt="">
+                </div>
+                <div class="card">
+                    <img src="img/card-img/image4.png" alt="">
+                </div>
+                <div class="card">
+                    <img src="img/card-img/image5.png" alt="">
+                </div>
+                <div class="card">
+                    <img src="img/card-img/image6.png" alt="">
+                </div>
+                <div class="card">
+                    <img src="img/card-img/image7.png" alt="">
+                </div>
+                <div class="card">
+                    <img src="img/card-img/image8.png" alt="">
+                </div>
+                <div class="card">
+                    <img src="img/card-img/image9.png" alt="">
+                </div>
+                <div class="card">
+                    <img src="img/card-img/image10.png" alt="">
+                </div>
+                <div class="card">
+                    <img src="img/card-img/image11.png" alt="">
+                </div>
+            </div>
+
+            <div class="products">
+                <div class="prod">
+                    <img class="imgs" src="img/products/image1.png" alt="">
+                    <p>HOMT Silver Dial Stainless Steel Strap Analog Watch  - For Men T0043SM01 - 38mm</p>
+                    <h2>Only at ₹226</h2>
+                </div>
+                <div class="prod">
+                    <img class="imgs" src="img/products/image2.png" alt="">
+                    <p>Walrus Polo Series Analog Watch - For Men WWM-POLO-010707</p>
+                    <h2>Only at ₹382</h2>
+                </div>
+                <div class="prod">
+                    <img class="imgs" src="img/products/image3.png" alt="">
+                    <p>Bata Office Formal Shoes Lace Up For Men (Black , 9)</p>
+                    <h2>Only at ₹741</h2>
+                </div>
+                <div class="prod">
+                    <img class="imgs" src="img/products/image4.png" alt="">
+                    <p>Goboult Mustang Ampvault V20 20000 mAh Power Bank</p>
+                    <h2>Only at ₹1,499</h2>
+                </div>
+                <div class="prod">
+                    <img class="imgs" src="img/products/image5.png" alt="">
+                    <p>URBN 10000 mAh 22.5 W Ultra Compact Pocket Size Power Bank</p>
+                    <h2>Only at ₹999</h2>
+                </div>
+                <div class="prod">
+                    <img class="imgs" src="img/products/image6.png" alt="">
+                    <p>TRIGGR Rizz with 40H Playback, Spherical Design, 13mm Drivers, Rich Bass, Fast Charging Bluetooth Headset</p>
+                    <h2>Only at ₹599</h2>
+                </div>
+                <div class="prod">
+                    <img class="imgs" src="img/products/image7.png" alt="">
+                    <p>Buds VS102 Plus with 70 Hrs Playtime, Environmental Noise Cancellation, Quad Mic Bluetooth Headset</p>
+                    <h2>Only at ₹999</h2>
+                </div>
+                <div class="prod">
+                    <img class="imgs" src="img/products/image8.png" alt="">
+                    <p>Ambrane 10000 mAh 22.5 W Wireless With MagSafe Power Bank</p>
+                    <h2>Only at ₹1,299</h2>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="flex-all-center">
+        <p>Copyright &copy; locals.shop.com</p>
+    </footer>
+
+    <script>
+    const menuIcon = document.getElementById("menuIcon");
+    const navLinks = document.getElementById("navLinks");
+
+    menuIcon.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+    });
+</script>
+
+</body>
+</html>

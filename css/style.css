@@ -1,0 +1,227 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+:root {
+    --main-bg-color: #a52a3b54;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lato', sans-serif;
+}
+
+header {
+    width: 100%;
+    background-color: var(--main-bg-color);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 250px;
+    padding: 0 50px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+}
+
+nav ul {
+    width: 40vw;
+    height: 60px;
+    display: flex;
+    align-items: center;
+}
+
+nav ul li {
+    list-style: none;
+    padding: 0px 23px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: black;
+}
+
+nav ul li a:hover {
+    color: white;
+    font-weight: bold;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+}
+
+.search input {
+    width: 500px;
+    height: 35px;
+    border-radius: 5px;
+    padding: 0px 15px;
+    margin: 0px 10px 0 50px;
+}
+
+.btn {
+    height: 30px;
+    width: 60px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background-color: var(--main-bg-color);
+    margin: 5px;
+    padding: 10px;
+    cursor: pointer;
+    font-family: 'Lato', sans-serif;
+}
+
+.container {
+    min-height: calc(100vh - 60px - 12vh);
+}
+
+.ad {
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+}
+
+.card {
+    flex-shrink: 0;
+}
+
+.card img {
+    width: 50vw;
+    margin: 5px;
+    padding: 5px;
+}
+
+.products {
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+.prod {
+    width: 230px;
+    margin: 10px;
+    padding: 10px;
+    border: thin black solid;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.imgs {
+    width: 200px;
+    height: 40vh;
+}
+
+footer {
+    background-color: var(--main-bg-color);
+    color: black;
+    height: 12vh;
+    font-style: italic;
+}
+
+/* Hamburger menu hidden on desktop */
+.menu-icon {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+    padding-right: 20px;
+}
+
+/* Tablet view */
+@media screen and (max-width: 900px) and (min-width: 701px) {
+    nav {
+        flex-direction: column;
+        padding: 10px 0;
+    }
+
+    .logo img {
+        padding: 0;
+        width: 120px;
+    }
+
+    nav ul {
+        width: 100%;
+        height: auto;
+        justify-content: center;
+        margin: 10px 0;
+    }
+
+    nav ul li {
+        padding: 8px 15px;
+    }
+
+    .search {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .search input {
+        width: 80%;
+        margin: 5px;
+    }
+
+    .btn {
+        margin-top: 8px;
+    }
+}
+
+/* Mobile view */
+@media screen and (max-width: 700px) {
+    nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 10px;
+    }
+
+    .logo img {
+        padding: 0;
+        width: 120px;
+    }
+
+    .menu-icon {
+        display: block;
+    }
+
+    nav ul {
+        display: none;
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+
+    nav ul li {
+        padding: 8px 0;
+    }
+
+    .search {
+        width: 75%;
+        margin-top: 10px;
+    }
+
+    .search input {
+        width: 100%;
+        margin: 0;
+    }
+
+    .btn {
+        margin-top: 10px;
+        width: 70px;
+    }
+}
